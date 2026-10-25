@@ -48,3 +48,7 @@ Pack Picker can launch the game embedded. This has two advantages:
 - When embedded, you can instantly terminate the game and switch back to the pack picker with a shortcut (default: alt+X)
 
 Note that starting the game embedded will trigger a warning from Steam because the app is passing custom launch parameters to the game. This is for your safety and cannot be disabled.
+
+## Known Bugs
+
+- When adding new packs, saved selections will automatically include them rather than exclude them (this is because new packs are enabled by default and the game only tracks which packs are disabled, not the other way around)
